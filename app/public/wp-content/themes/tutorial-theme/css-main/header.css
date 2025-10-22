@@ -1,0 +1,111 @@
+:root {
+    --primary: #3a86fe;
+    --secondary: #234d94;
+    --ttertiary: #2e4773;
+    --header: #3f444d;
+    --small-text: #1e1e1f;
+}
+
+
+.top-header {
+    display: flex;
+    background-color: #e1e1e1;
+    padding: 4px 120px;
+}
+
+.top-header a,
+.top-header span {
+    color: var(--small-text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.right-links.col-md-6 {
+    display: flex;
+    justify-content: end;
+}
+
+.left-links.col-md-6.gap-3 {
+    display: flex;
+}
+
+.mid-container {
+    background-color: var(--primary);
+    padding: 22px 120px;
+    text-align: center;
+}
+
+.search-bar button,
+.search-bar input {
+    padding: 8px;
+    border-radius: 15px 0px 0px 15px;
+    border: none;
+}
+
+.search-bar input {
+    width: 745px;
+}
+
+.search-bar button {
+    width: 12%;
+    background-color: var(--small-text);
+    color: #e1e1e1;
+    font-weight: 800;
+}
+
+.mid-container a span {
+    text-decoration: none;
+    color: var(--small-text);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.icons a {
+    color: white ;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.icons.col-md-4 {
+    flex: 0 0 auto;
+}
+
+a.logo.col-md-4 {
+    text-decoration: none;
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.bottom-header {
+    display: flex;
+    background-color: #e1e1e1;
+    padding: 4px 120px;
+}
+
+.bottom-header a {
+    color: var(--small-text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.bottom-container {
+    gap: 11rem;
+}
+
+.search-bar.col-md-6 {
+    display: flex;
+    background-color: white;
+    text-align: center;
+    align-items: center;
+}
+
+button.search-button {
+    border-radius: 0px 12px 12px 0px;
+}
+
+.search-bar {
+    padding: 0px;
+}

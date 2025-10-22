@@ -1,0 +1,29 @@
+header  {
+    background: red;
+    width: 100%;
+    height: 40px;
+    align-items: center;
+    display: flex;
+}
+
+.page-wrap {
+    padding: 2rem 0;
+}
+
+header .top-bar {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .top-bar li a {
+    text-decoration: none;
+    padding: 2rem 2rem;
+    color: azure;
+    font-size: medium;
+    
+}
+

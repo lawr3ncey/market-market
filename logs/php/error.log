@@ -1,0 +1,220 @@
+[26-Sep-2025 01:30:41 UTC] PHP Parse error:  syntax error, unexpected identifier "get_headers" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:31:15 UTC] PHP Parse error:  syntax error, unexpected identifier "get_headers" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:31:32 UTC] PHP Parse error:  syntax error, unexpected identifier "get_header" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:32:38 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:33:14 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:33:49 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:33:55 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[26-Sep-2025 01:35:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_footers() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:2
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#3 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 2
+[28-Sep-2025 03:27:08 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[28-Sep-2025 03:27:22 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[28-Sep-2025 03:27:36 UTC] PHP Fatal error:  Uncaught ArgumentCountError: get_headers() expects at least 1 argument, 0 given in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php:1
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php(1): get_headers()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#4 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\front-page.php on line 1
+[28-Sep-2025 08:42:44 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:42:44 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:42:44 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:42:44 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:42:52 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:42:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 367
+[28-Sep-2025 08:42:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 368
+[28-Sep-2025 08:43:51 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:43:52 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:43:52 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:43:52 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:44:14 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:44:14 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:45:30 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:45:30 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:46:43 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:46:43 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 08:46:43 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 13
+[28-Sep-2025 09:33:05 UTC] PHP Warning:  Attempt to read property "title" on null in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\class-wp-customize-widgets.php on line 926
+[28-Sep-2025 10:46:43 UTC] PHP Parse error:  syntax error, unexpected end of file in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\includes\section-content.php on line 5
+[28-Sep-2025 10:48:12 UTC] PHP Parse error:  syntax error, unexpected end of file in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\includes\section-content.php on line 5
+[28-Sep-2025 10:48:55 UTC] PHP Parse error:  syntax error, unexpected end of file in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\includes\section-content.php on line 5
+[28-Sep-2025 16:08:41 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 30
+[28-Sep-2025 16:09:05 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 30
+[28-Sep-2025 16:09:37 UTC] PHP Parse error:  syntax error, unexpected end of file in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 31
+[28-Sep-2025 16:09:37 UTC] PHP Parse error:  syntax error, unexpected end of file in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 31
+[30-Sep-2025 14:01:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_nav_menusssss() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php:26
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\Lenovo...')
+#5 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26
+[30-Sep-2025 14:01:09 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 367
+[30-Sep-2025 14:01:09 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 368
+[30-Sep-2025 14:01:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_nav_menusssss() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php:26
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#5 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26
+[30-Sep-2025 14:01:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_nav_okay() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php:26
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\Lenovo...')
+#5 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26
+[30-Sep-2025 14:01:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_nav_okay() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php:26
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#5 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26
+[30-Sep-2025 14:02:04 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function register_nav_menu(), 1 passed in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26 and exactly 2 expected in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php:136
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php(26): register_nav_menu(Array)
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\Lenovo...')
+#6 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php on line 136
+[30-Sep-2025 14:02:04 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function register_nav_menu(), 1 passed in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26 and exactly 2 expected in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php:136
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php(26): register_nav_menu(Array)
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#6 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php on line 136
+[30-Sep-2025 14:02:24 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function register_nav_menu(), 1 passed in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26 and exactly 2 expected in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php:136
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php(26): register_nav_menu(Array)
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\Lenovo...')
+#6 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php on line 136
+[30-Sep-2025 14:02:24 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function register_nav_menu(), 1 passed in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26 and exactly 2 expected in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php:136
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php(26): register_nav_menu(Array)
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#6 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php on line 136
+[30-Sep-2025 14:02:37 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function register_nav_menu(), 1 passed in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26 and exactly 2 expected in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php:136
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php(26): register_nav_menu(Array)
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\Lenovo...')
+#6 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php on line 136
+[30-Sep-2025 14:02:37 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function register_nav_menu(), 1 passed in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26 and exactly 2 expected in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php:136
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php(26): register_nav_menu(Array)
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#6 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\nav-menu.php on line 136
+[30-Sep-2025 14:05:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_nav_okay() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php:26
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\Lenovo...')
+#5 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26
+[30-Sep-2025 14:05:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function register_nav_okay() in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php:26
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-settings.php(695): include()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-config.php(103): require_once('C:\\Users\\Lenovo...')
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-load.php(50): require_once('C:\\Users\\Lenovo...')
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\Lenovo...')
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#5 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\functions.php on line 26
+[01-Oct-2025 14:16:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Bootstrap_Navwalker" not found in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\header.php:140
+Stack trace:
+#0 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template.php(810): require_once()
+#1 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template.php(745): load_template('C:\\Users\\Lenovo...', true, Array)
+#2 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\page.php(1): get_header()
+#4 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\template-loader.php(106): include('C:\\Users\\Lenovo...')
+#5 C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Lenovo...')
+#6 C:\Users\Lenovo\Local Sites\tutorial2\app\public\index.php(17): require('C:\\Users\\Lenovo...')
+#7 {main}
+  thrown in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-content\themes\tutorial-theme\header.php on line 140
+[01-Oct-2025 16:01:57 UTC] PHP Warning:  Attempt to read property "title" on null in C:\Users\Lenovo\Local Sites\tutorial2\app\public\wp-includes\class-wp-customize-widgets.php on line 926
